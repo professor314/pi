@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-dl/
+*.egg-info/
+.pytest_cache/
+.hypothesis/
+.ipynb_checkpoints/
+.kiro/
+build/
+dist/
